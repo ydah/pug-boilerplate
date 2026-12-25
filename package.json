@@ -52,7 +52,7 @@
     "pug": "^3.0.0",
     "pug-cli2": "^1.0.0-alpha6.1",
     "pug-loader": "^2.4.0",
-    "stylelint": "^13.8.0",
+    "stylelint": "^18.2.0",
     "stylelint-config-prettier": "^8.0.2",
     "stylelint-config-recommended-scss": "^4.2.0",
     "stylelint-prettier": "^1.1.2",
